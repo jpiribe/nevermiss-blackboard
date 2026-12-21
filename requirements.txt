@@ -1,15 +1,15 @@
 # Versiones exactas (incluidas las transitivas). Dependabot propone las actualizaciones.
 # Directas: icalendar, recurring-ical-events, requests, tzdata.
-certifi==2026.10.23
-charset-normalizer==3.5.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
 click==8.5.1
-icalendar==7.3.0
-idna==3.20
+icalendar==7.3.3
+idna==3.22
 python-dateutil==2.9.0.post0
-recurring-ical-events==3.8.2
+recurring-ical-events==3.10.3
 requests==2.34.2
 six==1.17.0
 typing-extensions==4.16.0
 tzdata==2026.6
-urllib3==2.8.0
-x-wr-timezone==2.0.1
+urllib3==2.8.1
+x-wr-timezone==3.0.0
